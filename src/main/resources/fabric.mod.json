@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "parrymod",
+  "version": "${version}",
+  "name": "Parry",
+  "description": "Time a parry with RMB + LMB and press Space to negate incoming damage.",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["com.parrymod.ParryMod"],
+    "client": ["com.parrymod.client.ParryModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
